@@ -57,43 +57,20 @@ An Android application designed to streamline campus placements by connecting st
 ## 🖼 UI Screenshots
 
 - Login / Registration Pages
-  <p align="center">
-  <img src="CRS Screenshots/Screenshot_20250315-095730_CRS 2025.jpg" alt="CRS app screenshot" width="180" height="376"/>
-  <img src="CRS Screenshots/Screenshot_20250315-101041_CRS 2025.jpg" alt="CRS app screenshot" width="180" height="376"/>
-  <img src="CRS Screenshots/Screenshot_20250315-101055_CRS 2025.jpg" alt="CRS app screenshot" width="180" height="376"/>
-    <br>
-  <img src="CRS Screenshots/Screenshot_20250315-101909_CRS 2025.jpg" alt="CRS app screenshot" width="180" height="376"/>
-  <img src="CRS Screenshots/Screenshot_20250315-101920_CRS 2025.jpg" alt="CRS app screenshot" width="180" height="376"/>
-  <img src="CRS Screenshots/Screenshot_20250315-101932_CRS 2025.jpg" alt="CRS app screenshot" width="180" height="376"/>
-  </p>
+  <img width="1080" height="2258" alt="image" src="https://github.com/user-attachments/assets/ccc8a5aa-0839-41c2-bcf0-059a1c50aba6" />
+
 
 - Dashboards (Student, Company, Admin)
-  <p align="center">
-  <img src="CRS Screenshots/Screenshot_20250315-102501_CRS 2025.jpg"" alt="CRS app screenshot" width="180" height="376"/>
-  <img src="CRS Screenshots/Screenshot_20250315-111825_CRS 2025.jpg" alt="CRS app screenshot" width="180" height="376"/>
-  <img src="CRS Screenshots/Screenshot_20250315-113609_CRS 2025.jpg" alt="CRS app screenshot" width="180" height="376"/>
-  </p>
+  <img width="1080" height="2262" alt="image" src="https://github.com/user-attachments/assets/1fd345d0-a8b6-4b32-9413-698da48c7088" />
   
 - Student Functionalities (Search Job, Apply Job, Track Application & Interview Status)
-  <p align="center">
-  <img src="CRS Screenshots/Screenshot_20250315-111838_CRS 2025.jpg"" alt="CRS app screenshot" width="180" height="376"/>
-  <img src="CRS Screenshots/Screenshot_20250315-111929_CRS 2025.jpg"" alt="CRS app screenshot" width="180" height="376"/>
-  <img src="CRS Screenshots/Screenshot_20250315-112108_CRS 2025.jpg"" alt="CRS app screenshot" width="180" height="376"/>
-  <img src="CRS Screenshots/Screenshot_20250315-112123_CRS 2025.jpg"" alt="CRS app screenshot" width="180" height="376"/>
-  </p>
+  <img width="1080" height="2262" alt="image" src="https://github.com/user-attachments/assets/2ffcc4fb-f8b1-44db-92b1-2fcf90bd7432" />
 
 - Company Functionalities (Post Job, Review Applications, Schedule Interview)
-  <p align="center">
-  <img src="CRS Screenshots/Screenshot_20250315-113649_CRS 2025.jpg"" alt="CRS app screenshot" width="180" height="376"/>
-  <img src="CRS Screenshots/Screenshot_20250315-113706_CRS 2025.jpg"" alt="CRS app screenshot" width="180" height="376"/>
-  <img src="CRS Screenshots/Screenshot_20250315-113730_CRS 2025.jpg"" alt="CRS app screenshot" width="180" height="376"/>
-  </p>
-  
+  <img width="1080" height="2259" alt="image" src="https://github.com/user-attachments/assets/506e2409-6fa7-486a-ae95-3b9999fab0ac" />
+
 - Feedback Forms
-  <p align="center">
-  <img src="CRS Screenshots/Screenshot_20250315-112144_CRS 2025.jpg"" alt="CRS app screenshot" width="180" height="376"/>
-  <img src="CRS Screenshots/Screenshot_20250315-113811_CRS 2025.jpg"" alt="CRS app screenshot" width="180" height="376"/>
-  </p>
+  <img width="972" height="2246" alt="image" src="https://github.com/user-attachments/assets/eb6227d9-36fb-478d-8396-4d1f7ab84b8f" />
 
 - Admin Management Panels
 
